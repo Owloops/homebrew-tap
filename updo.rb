@@ -5,21 +5,21 @@
 class Updo < Formula
   desc "Uptime monitoring CLI tool with alerting and advanced settings"
   homepage "https://github.com/Owloops/updo"
-  version "0.6.0"
+  version "0.6.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Owloops/updo/releases/download/v0.6.0/updo_Darwin_x86_64"
-      sha256 "67722a490f5629e3aad2c1432a053d26612ddc5f40001f753e54e716729a0695"
+      url "https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Darwin_x86_64"
+      sha256 "14d224441e36d07b86167afdf21efa2d6baebcffa3f64231a3a678f7da8b6fb7"
 
       define_method(:install) do
         bin.install "updo_Darwin_x86_64" => "updo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Owloops/updo/releases/download/v0.6.0/updo_Darwin_arm64"
-      sha256 "7eda5e8912b879363c8e8a1d20ae4dae51261ac85314e313c99f5fb17240b395"
+      url "https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Darwin_arm64"
+      sha256 "7267e4534f75e44ad1b8648f2d313bace972f3f54daf7ad56eb83dd633565567"
 
       define_method(:install) do
         bin.install "updo_Darwin_arm64" => "updo"
@@ -29,15 +29,15 @@ class Updo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Owloops/updo/releases/download/v0.6.0/updo_Linux_x86_64"
-      sha256 "a8d72feda07f78dac30deb0f2c07bfca85a5df0c0b63f6f9a92139bb47bd127a"
+      url "https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Linux_x86_64"
+      sha256 "4fe81bf91794d8fd964f5802b50c366b25571ba6aa3934221fff7647b30c6a1d"
       define_method(:install) do
         bin.install "updo_Linux_x86_64" => "updo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Owloops/updo/releases/download/v0.6.0/updo_Linux_arm64"
-      sha256 "dcb2c2bdac201cabeaaedd0f3a97dd23dfd757e3053b893fe52e760631e3e901"
+      url "https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Linux_arm64"
+      sha256 "1605a6f448a1b29f23e111f7aa839f4014f77293ef1a2755e1896b9f45140a08"
       define_method(:install) do
         bin.install "updo_Linux_arm64" => "updo"
       end
