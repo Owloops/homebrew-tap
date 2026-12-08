@@ -5,23 +5,23 @@
 class Tfjournal < Formula
   desc "Record Terraform runs with git context, timing, and resource events"
   homepage "https://github.com/Owloops/tfjournal"
-  version "0.1.5"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Owloops/tfjournal/releases/download/v0.1.5/tfjournal_Darwin_x86_64"
-      sha256 "a68be51b5c0ea8fec4e8512f90a0040f9f9c4c1bd0860221c80424ce490b1e08"
+      url "https://github.com/Owloops/tfjournal/releases/download/v0.2.0/tfjournal_Darwin_x86_64"
+      sha256 "196282f4ef8ea04dc9d45bfa0c283b939802d0dc44a3b589a1529c5bd6d647c4"
 
-      def install
+      define_method(:install) do
         bin.install "tfjournal_Darwin_x86_64" => "tfjournal"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Owloops/tfjournal/releases/download/v0.1.5/tfjournal_Darwin_arm64"
-      sha256 "5f8a7af03de2dcde9e41a7955561dfb489ea77f047d39c6d7bc5a7ffb05b6443"
+      url "https://github.com/Owloops/tfjournal/releases/download/v0.2.0/tfjournal_Darwin_arm64"
+      sha256 "2e24677a319be54a2d74f8da7e639558e322c0aa0d2b27ee65dbe7753f04b80b"
 
-      def install
+      define_method(:install) do
         bin.install "tfjournal_Darwin_arm64" => "tfjournal"
       end
     end
@@ -29,16 +29,16 @@ class Tfjournal < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Owloops/tfjournal/releases/download/v0.1.5/tfjournal_Linux_x86_64"
-      sha256 "754aff35c028f88fbfff576f324245c3a9d607dad1cd75236fa86e17f2d40d0c"
-      def install
+      url "https://github.com/Owloops/tfjournal/releases/download/v0.2.0/tfjournal_Linux_x86_64"
+      sha256 "a7ec9ba1eca3a1a18c24e08d8a6c37a94ab2b19a4981bc76984446b132ae8eec"
+      define_method(:install) do
         bin.install "tfjournal_Linux_x86_64" => "tfjournal"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Owloops/tfjournal/releases/download/v0.1.5/tfjournal_Linux_arm64"
-      sha256 "a1a2c3ba42b1c2eec5a2ab164b6d9e33eb61119bdc46dd40e84d541b42cafee4"
-      def install
+      url "https://github.com/Owloops/tfjournal/releases/download/v0.2.0/tfjournal_Linux_arm64"
+      sha256 "5c4543e36545a5ec5e8a45b67ea075755717e1306c34a211a22efe72bb24abf9"
+      define_method(:install) do
         bin.install "tfjournal_Linux_arm64" => "tfjournal"
       end
     end
